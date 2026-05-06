@@ -1,0 +1,5 @@
+project_id = "sayfuueykbzruzqdfpry"
+
+# Make ai-generate-code function public (no JWT required)
+[functions.ai-generate-code]
+verify_jwt = false
